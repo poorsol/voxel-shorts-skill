@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+
+# Generated media and build outputs
+starter/out/
+starter/audio/*.mp3
+starter/audio/*.wav
+starter/public/audio/
+*.mp4
+*.mov
+*.wav
+*.mp3
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

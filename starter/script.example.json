@@ -1,0 +1,49 @@
+{
+  "title": "Don't Touch a Single Block",
+  "hook": ["DON'T TOUCH", "A SINGLE BLOCK"],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+14%",
+  "pitch": "-1Hz",
+  "fps": 30,
+  "beats": [
+    {
+      "id": "B01",
+      "text": "Don't touch a single block.",
+      "gap": 0.35
+    },
+    {
+      "id": "B02",
+      "text": "In this world, one rule decides everything: every block you touch turns into live TNT.",
+      "gap": 0.25
+    },
+    {
+      "id": "B03",
+      "text": "Take one step forward, and the ground beneath your boots detonates.",
+      "gap": 0.4
+    },
+    {
+      "id": "B04",
+      "text": "Try chopping a tree for wood, and the entire trunk lights up like a bomb.",
+      "gap": 0.4
+    },
+    {
+      "id": "B05",
+      "text": "Sprint across the floating islands while the world collapses behind you.",
+      "gap": 0.45
+    },
+    {
+      "id": "B06",
+      "text": "One mistake ends the run. In the end, only water keeps you alive.",
+      "gap": 1.2
+    }
+  ],
+  "sfx_keywords": {
+    "tnt_reveal": { "beat": "B02", "keyword": "tnt" },
+    "step_foot": { "beat": "B03", "keyword": "step" },
+    "step_boom": { "beat": "B03", "keyword": "detonates" },
+    "tree_chop": { "beat": "B04", "keyword": "chopping" },
+    "tree_boom": { "beat": "B04", "keyword": "bomb" },
+    "climax_start": { "beat": "B05", "keyword": "sprint" },
+    "calm_start": { "beat": "B06", "keyword": "water" }
+  }
+}
